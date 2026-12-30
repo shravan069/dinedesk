@@ -1,4 +1,5 @@
 # DineDesk
+**Live Demo:** https://dinedesk-2lkq.onrender.com
 
 A restaurant ordering and table management platform. Guests browse a live menu, order for dine-in, takeaway or delivery, track their order and reserve tables. The kitchen works a timed board, and managers keep the menu, floor plan, staff and payments in one console.
 
